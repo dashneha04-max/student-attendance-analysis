@@ -25,6 +25,10 @@ It calculates attendance percentage, class average, and finds students with low 
 ```bash
 pip install pandas matplotlib
 python main.py
+
+
+
+
 Result
 - Prints Student Attendance Report
 - Creates attendance_chart.png
