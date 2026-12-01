@@ -29,9 +29,6 @@ python main.py
 
 
 
-
-
-
 Result
 - Prints Student Attendance Report
 - Creates attendance_chart.png
